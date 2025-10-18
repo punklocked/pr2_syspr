@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Eblan\\Desktop\\zd4_v11\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C57E428A-0766-4C23-B31E-B001CD378648}|pr2_syspr\\pr2_syspr.vcxproj|C:\\Users\\Eblan\\Desktop\\zd4_v11\\pr2_syspr\\pr2_syspr.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C57E428A-0766-4C23-B31E-B001CD378648}|pr2_syspr\\pr2_syspr.vcxproj|solutionrelative:pr2_syspr\\pr2_syspr.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "pr2_syspr.cpp",
+              "DocumentMoniker": "C:\\Users\\Eblan\\Desktop\\zd4_v11\\pr2_syspr\\pr2_syspr.cpp",
+              "RelativeDocumentMoniker": "pr2_syspr\\pr2_syspr.cpp",
+              "ToolTip": "C:\\Users\\Eblan\\Desktop\\zd4_v11\\pr2_syspr\\pr2_syspr.cpp",
+              "RelativeToolTip": "pr2_syspr\\pr2_syspr.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-18T05:01:42.875Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

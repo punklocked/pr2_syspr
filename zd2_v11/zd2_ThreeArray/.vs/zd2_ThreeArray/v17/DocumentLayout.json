@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kate\\Desktop\\tasks\\zd2_v11\\zd2_ThreeArray\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C38395D-CFF9-489C-BEC3-F20818231C44}|zd2_ThreeArray\\zd2_ThreeArray.vcxproj|C:\\Users\\kate\\Desktop\\tasks\\zd2_v11\\zd2_ThreeArray\\zd2_ThreeArray\\zd2_ThreeArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4C38395D-CFF9-489C-BEC3-F20818231C44}|zd2_ThreeArray\\zd2_ThreeArray.vcxproj|solutionrelative:zd2_ThreeArray\\zd2_ThreeArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "zd2_ThreeArray.cpp",
+              "DocumentMoniker": "C:\\Users\\kate\\Desktop\\tasks\\zd2_v11\\zd2_ThreeArray\\zd2_ThreeArray\\zd2_ThreeArray.cpp",
+              "RelativeDocumentMoniker": "zd2_ThreeArray\\zd2_ThreeArray.cpp",
+              "ToolTip": "C:\\Users\\kate\\Desktop\\tasks\\zd2_v11\\zd2_ThreeArray\\zd2_ThreeArray\\zd2_ThreeArray.cpp",
+              "RelativeToolTip": "zd2_ThreeArray\\zd2_ThreeArray.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-15T18:31:50.164Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
